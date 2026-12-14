@@ -38,5 +38,3 @@ Rise time is 10-90%. Only the PID meets both targets.
 | `plots/` | Step responses for P, PI and PID, the saturation cases, and the Simulink diagram |
 
 Motor parameters: R = 2 Ω, L = 0.5 H, J = 0.02 kg·m², b = 0.2 N·m·s/rad, K = 0.1 V·s/rad.
-
-The plots in `plots/` were regenerated from the same model and gains with a short Python script, after the original report's comparison table was corrected.
