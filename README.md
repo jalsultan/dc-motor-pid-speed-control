@@ -13,7 +13,7 @@ Term project for Automatic Control at King Khalid University (2026). The aim was
 
 The controller was not the limiting factor. With the specified ±24 V supply, the motor can only reach about 5.85 rad/s. Reaching 100 rad/s needs about 410 V at steady state, because of the motor's high friction (b = 0.2). A real 24 V design would need a motor with a higher torque constant or a gearbox.
 
-A second finding: once the controller output hits the voltage limit, PI and PID behave almost the same and the integrator winds up. This is why practical controllers use anti-windup.
+A later review of the results found a second issue: once the controller output hits the voltage limit, PI and PID behave almost the same, because the integrator winds up. This is why practical controllers use anti-windup, which the Verilog version adds
 
 ## Results (saturation removed)
 
